@@ -1,8 +1,8 @@
 # @buyuldawevv/logger
 
-A lightweight, simple and colorful logger for Node.js and TypeScript applications.
+A lightweight, simple, and colorful logger for Node.js and TypeScript applications.
 
-Display structured log messages with timestamps and ANSI terminal colors.
+Display log messages with timestamps, ANSI terminal colors, and support for different JavaScript data types.
 
 ## Installation
 
@@ -67,6 +67,52 @@ logger({
 });
 ```
 
+## Supported Message Types
+
+The `message` property accepts different JavaScript values.
+
+**String**
+
+```typescript
+logger({
+  message: "Hello, world!"
+});
+```
+
+**Number and Boolean**
+
+```typescript
+logger({ message: 200 });
+logger({ message: true });
+```
+
+**Object and Array**
+
+```typescript
+logger({
+  message: {
+    id: 1,
+    name: "Ali",
+    active: true
+  }
+});
+
+logger({
+  message: ["Node.js", "TypeScript", "Express"]
+});
+```
+
+**Error**
+
+```typescript
+logger({
+  message: new Error("Something went wrong"),
+  type: "error"
+});
+```
+
+Other JavaScript values, including `null`, `undefined`, `bigint`, `symbol`, and functions, can also be passed as messages.
+
 ## Default Log Type
 
 If the `type` property is omitted, the logger automatically uses `info`.
@@ -106,10 +152,11 @@ Additional formatting:
 [2026-12-12T00:00:04.000Z] [DEBUG] Debug information
 ```
 
-Each message includes:
+Each log message includes:
+
 - ISO 8601 timestamp
 - Uppercase log type
-- Message content
+- Formatted message content
 - ANSI terminal color formatting
 
 ## TypeScript Support
@@ -129,7 +176,7 @@ import type { ILogger, LogType } from "@buyuldawevv/logger";
 
 | Property | Type | Required | Default |
 |---|---|---|---|
-| `message` | `string` | Yes | — |
+| `message` | `unknown` | Yes | — |
 | `type` | `LogType` | No | `"info"` |
 
 ### `LogType`
@@ -141,6 +188,15 @@ type LogType =
   | "warn"
   | "error"
   | "debug";
+```
+
+### `ILogger`
+
+```typescript
+interface ILogger {
+  message: unknown;
+  type?: LogType;
+}
 ```
 
 ## Requirements
@@ -158,4 +214,3 @@ This project is licensed under the [MIT License](LICENSE).
 **Author:** [@buyuldawevv](https://www.npmjs.com/~buyuldawevv)
 
 **Package:** [@buyuldawevv/logger](https://www.npmjs.com/package/@buyuldawevv/logger)
-
