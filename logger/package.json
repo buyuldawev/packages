@@ -23,6 +23,7 @@
     "prepublishOnly": "npm run build"
   },
   "devDependencies": {
+    "@types/node": "^26.6.12",
     "tsup": "^8.5.0",
     "typescript": "^5.0.0"
   }
