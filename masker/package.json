@@ -1,0 +1,40 @@
+{
+  "name": "@buyuldawevv/masker",
+  "version": "1.0.1",
+  "description": "A lightweight and flexible number masking utility for JavaScript and TypeScript.",
+  "keywords": [
+    "number-mask",
+    "mask",
+    "phone-mask",
+    "wallet-mask",
+    "data-masking",
+    "typescript"
+  ],
+  "license": "MIT",
+  "type": "module",
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js"
+    }
+  },
+  "files": [
+    "dist",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "dev": "tsup src/index.ts --format esm --dts --watch",
+    "build": "tsup",
+    "prepublishOnly": "npm run build"
+  },
+  "devDependencies": {
+    "tsup": "^8.5.1",
+    "typescript": "^5.9.3"
+  },
+  "publishConfig": {
+    "access": "public"
+  }
+}
