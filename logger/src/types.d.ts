@@ -6,6 +6,6 @@ export type LogType =
   | "debug";
 
 export interface ILogger {
-  message: string;
+  message: unknown;
   type?: LogType;
 }

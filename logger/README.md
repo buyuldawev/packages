@@ -205,10 +205,6 @@ interface ILogger {
 - JavaScript or TypeScript
 - An ANSI-compatible terminal for colored output
 
-## License
-
-This project is licensed under the [MIT License](LICENSE).
-
 ---
 
 **Author:** [@buyuldawevv](https://www.npmjs.com/~buyuldawevv)
