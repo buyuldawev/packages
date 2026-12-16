@@ -123,8 +123,9 @@ The original value is not encrypted or securely stored. Masking should not be co
 
 ## License
 
-MIT © Buyuldawevv
+MIT © [@buyuldawevv](https://www.npmjs.com/~buyuldawevv)
 
-**Author:** [@buyuldawevv](https://www.npmjs.com/~buyuldawevv)
+## Packages
 
-**Package:** [@buyuldawevv/logger](https://www.npmjs.com/package/@buyuldawevv/masker)
+**Logger:** [@buyuldawevv/logger](https://www.npmjs.com/package/@buyuldawevv/logger)
+**Masker:** [@buyuldawevv/masker](https://www.npmjs.com/package/@buyuldawevv/masker)
