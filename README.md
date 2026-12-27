@@ -1,12 +1,13 @@
  <div align="center">
 
-## Building small tools. Solving everyday problems.
+# Open Source Packages
+
+### Building small tools. Solving everyday problems.
 
 A collection of lightweight JavaScript and TypeScript utilities developed and maintained by **[@buyuldawevv](https://github.com/buyuldawevv)**.
 
-[![GitHub](https://img.shields.io/badge/GitHub-buyuldawevv-181717?style=flat-square&logo=github)](https://github.com/buyuldawevv)
-[![npm](https://img.shields.io/badge/npm-packages-CB3837?style=flat-square&logo=npm&logoColor=white)](https://www.npmjs.com/~buyuldawevv)
-[![TypeScript](https://img.shields.io/badge/TypeScript-supported-3178C6?style=flat-square&logo=typescript&logoColor=white)](https://www.typescriptlang.org/)
+[![GitHub](https://img.shields.io/badge/GitHub-buyuldawev-4a95f7?logo=github&logoColor=white)](https://github.com/buyuldawev)
+[![npm](https://img.shields.io/badge/npm-%40buyuldawevv-green?logo=npm&logoColor=white)](https://www.npmjs.com/~buyuldawevv)
 
 </div>
 
@@ -20,23 +21,25 @@ Each package is independently developed, versioned, and published to npm. The go
 
 ## Packages
 
-### 01. `@buyuldawevv/logger`
+### 01. @buyuldawevv/logger
 
-[![npm version](https://img.shields.io/npm/v/@buyuldawevv/logger?style=flat-square)](https://www.npmjs.com/package/@buyuldawevv/logger)
-[![npm downloads](https://img.shields.io/npm/dm/@buyuldawevv/logger?style=flat-square)](https://www.npmjs.com/package/@buyuldawevv/logger)
-[![License](https://img.shields.io/npm/l/@buyuldawevv/logger?style=flat-square)](https://www.npmjs.com/package/@buyuldawevv/logger)
+A lightweight, simple, and colorful logger for Node.js and TypeScript applications.
 
+Provides structured console logging with ISO 8601 timestamps, ANSI terminal colors, and support for different JavaScript data types.
 
-**A lightweight, simple, and colorful logger for Node.js and TypeScript applications.**
-
-Provides structured console logging with timestamps, ANSI terminal colors, and support for different JavaScript data types.
+[![npm version](https://img.shields.io/npm/v/@buyuldawevv/logger?color=green&logo=npm&logoColor=white)](https://www.npmjs.com/package/@buyuldawevv/logger)
+[![npm downloads](https://img.shields.io/npm/dm/@buyuldawevv/logger?color=green&logo=npm&logoColor=white)](https://www.npmjs.com/package/@buyuldawevv/logger)
+[![License](https://img.shields.io/npm/l/@buyuldawevv/logger?color=green)](https://github.com/buyuldawev/logger.pkg/blob/main/LICENSE)
+[![GitHub](https://img.shields.io/badge/GitHub-Repository-4a95f7?logo=github&logoColor=white)](https://github.com/buyuldawev/logger.pkg)
 
 **Features**
-- Five log levels: `info`, `success`, `warn`, `error`, `debug`.
+
+- Five log levels: `info`, `success`, `warn`, `error`, and `debug`.
 - Automatic ISO 8601 timestamps.
-- Colorful terminal output.
+- Colorful ANSI terminal output.
 - Supports strings, numbers, objects, arrays, errors, and other JavaScript values.
 - TypeScript type definitions.
+- Simple function-based API.
 
 **Installation**
 
@@ -67,23 +70,26 @@ logger({
 
 ---
 
-### 02. `@buyuldawevv/masker`
+### 02. @buyuldawevv/masker
 
-[![npm version](https://img.shields.io/npm/v/@buyuldawevv/masker?style=flat-square)](https://www.npmjs.com/package/@buyuldawevv/masker)
-[![npm downloads](https://img.shields.io/npm/dm/@buyuldawevv/masker?style=flat-square)](https://www.npmjs.com/package/@buyuldawevv/masker)
-[![License](https://img.shields.io/npm/l/@buyuldawevv/masker?style=flat-square)](https://www.npmjs.com/package/@buyuldawevv/masker)
-
-**A lightweight and flexible number masking utility for JavaScript and TypeScript applications.**
+A lightweight and flexible number masking utility for JavaScript and TypeScript applications.
 
 Helps hide sensitive numeric information such as phone numbers, wallet numbers, account numbers, and other private identifiers.
 
+[![npm version](https://img.shields.io/npm/v/@buyuldawevv/masker?color=green&logo=npm&logoColor=white)](https://www.npmjs.com/package/@buyuldawevv/masker)
+[![npm downloads](https://img.shields.io/npm/dm/@buyuldawevv/masker?color=green&logo=npm&logoColor=white)](https://www.npmjs.com/package/@buyuldawevv/masker)
+[![License](https://img.shields.io/npm/l/@buyuldawevv/masker?color=green)](https://github.com/buyuldawev/masker.pkg/blob/main/LICENSE)
+[![GitHub](https://img.shields.io/badge/GitHub-Repository-4a95f7?logo=github&logoColor=white)](https://github.com/buyuldawev/masker.pkg)
+
 **Features**
-- Customizable visible characters.
-- Configurable masking character.
+
+- Configurable visible characters.
+- Custom masking character.
 - Phone number masking.
 - Wallet and account number masking.
 - Simple function-based API.
-- TypeScript support.
+- TypeScript type definitions.
+- Input validation.
 
 **Installation**
 
@@ -113,16 +119,16 @@ mask("+998901234567", {
 
 ---
 
-## Tech Stack
+## Technology Stack
 
 | Technology | Purpose |
 |---|---|
-| TypeScript | Development |
+| TypeScript | Package development |
 | JavaScript | Runtime compatibility |
 | Node.js | Runtime environment |
 | npm | Package distribution |
 
-## Philosophy
+## Development Philosophy
 
 I believe useful developer tools don't have to be complicated.
 
@@ -132,6 +138,7 @@ My approach to building packages:
 - **Reusability** — tools that work across different projects.
 - **Type Safety** — TypeScript support and predictable interfaces.
 - **Practicality** — solving real development problems.
+- **Maintainability** — clean and understandable code.
 
 ## Contributing
 
@@ -143,14 +150,15 @@ If you find an issue or have an idea for improvement, feel free to open an issue
 
 <div align="center">
 
-**Yuldawevv**
+### Yuldawevv
 
 Software Developer · Open Source Enthusiast
 
-[GitHub](https://github.com/buyuldawevv) · [npm](https://www.npmjs.com/~buyuldawevv)
+[![GitHub](https://img.shields.io/badge/GitHub-buyuldawev-4a95f7?logo=github&logoColor=white)](https://github.com/buyuldawev)
+[![npm](https://img.shields.io/badge/npm-%40buyuldawevv-green?logo=npm&logoColor=white)](https://www.npmjs.com/~buyuldawevv)
 
 ---
 
-*Built with curiosity. Shared with the community.*
+**Built with curiosity. Shared with the community.**
 
 </div>
