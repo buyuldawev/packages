@@ -1,10 +1,10 @@
-<div align="center">
+ <div align="center">
 
 ## Building small tools. Solving everyday problems.
 
-A collection of lightweight JavaScript and TypeScript utilities developed and maintained by **[@buyuldawev](https://github.com/buyuldawevv)**.
+A collection of lightweight JavaScript and TypeScript utilities developed and maintained by **[@buyuldawevv](https://github.com/buyuldawevv)**.
 
-[![GitHub](https://img.shields.io/badge/GitHub-buyuldawevv-181717?style=flat-square&logo=github)](https://github.com/buyuldawev)
+[![GitHub](https://img.shields.io/badge/GitHub-buyuldawevv-181717?style=flat-square&logo=github)](https://github.com/buyuldawevv)
 [![npm](https://img.shields.io/badge/npm-packages-CB3837?style=flat-square&logo=npm&logoColor=white)](https://www.npmjs.com/~buyuldawevv)
 [![TypeScript](https://img.shields.io/badge/TypeScript-supported-3178C6?style=flat-square&logo=typescript&logoColor=white)](https://www.typescriptlang.org/)
 
@@ -22,9 +22,11 @@ Each package is independently developed, versioned, and published to npm. The go
 
 ### 01. `@buyuldawevv/logger`
 
+[![GitHub repo](https://img.shields.io/badge/GitHub-Repository-181717?style=flat-square&logo=github)](https://github.com/buyuldawev/logger.pkg)
 [![npm version](https://img.shields.io/npm/v/@buyuldawevv/logger?style=flat-square)](https://www.npmjs.com/package/@buyuldawevv/logger)
 [![npm downloads](https://img.shields.io/npm/dm/@buyuldawevv/logger?style=flat-square)](https://www.npmjs.com/package/@buyuldawevv/logger)
 [![License](https://img.shields.io/npm/l/@buyuldawevv/logger?style=flat-square)](https://www.npmjs.com/package/@buyuldawevv/logger)
+
 
 **A lightweight, simple, and colorful logger for Node.js and TypeScript applications.**
 
@@ -59,12 +61,16 @@ logger({
 });
 ```
 
-[View on npm ↗](https://www.npmjs.com/package/@buyuldawevv/logger)
+**Links**
+
+- [npm Package](https://www.npmjs.com/package/@buyuldawevv/logger)
+- [GitHub Repository](https://github.com/buyuldawev/logger.pkg)
 
 ---
 
 ### 02. `@buyuldawevv/masker`
 
+[![GitHub repo](https://img.shields.io/badge/GitHub-Repository-181717?style=flat-square&logo=github)](https://github.com/buyuldawev/masker.pkg)
 [![npm version](https://img.shields.io/npm/v/@buyuldawevv/masker?style=flat-square)](https://www.npmjs.com/package/@buyuldawevv/masker)
 [![npm downloads](https://img.shields.io/npm/dm/@buyuldawevv/masker?style=flat-square)](https://www.npmjs.com/package/@buyuldawevv/masker)
 [![License](https://img.shields.io/npm/l/@buyuldawevv/masker?style=flat-square)](https://www.npmjs.com/package/@buyuldawevv/masker)
@@ -102,7 +108,10 @@ mask("+998901234567", {
 // "+998******4567"
 ```
 
-[View on npm ↗](https://www.npmjs.com/package/@buyuldawevv/masker)
+**Links**
+
+- [npm Package](https://www.npmjs.com/package/@buyuldawevv/masker)
+- [GitHub Repository](https://github.com/buyuldawev/masker.pkg)
 
 ---
 
@@ -136,11 +145,11 @@ If you find an issue or have an idea for improvement, feel free to open an issue
 
 <div align="center">
 
-**Yuldawev**
+**Yuldawevv**
 
 Software Developer · Open Source Enthusiast
 
-[GitHub](https://github.com/buyuldawev) · [npm](https://www.npmjs.com/~buyuldawevv)
+[GitHub](https://github.com/buyuldawevv) · [npm](https://www.npmjs.com/~buyuldawevv)
 
 ---
 
