@@ -22,7 +22,6 @@ Each package is independently developed, versioned, and published to npm. The go
 
 ### 01. `@buyuldawevv/logger`
 
-[![GitHub repo](https://img.shields.io/badge/GitHub-Repository-181717?style=flat-square&logo=github)](https://github.com/buyuldawev/logger.pkg)
 [![npm version](https://img.shields.io/npm/v/@buyuldawevv/logger?style=flat-square)](https://www.npmjs.com/package/@buyuldawevv/logger)
 [![npm downloads](https://img.shields.io/npm/dm/@buyuldawevv/logger?style=flat-square)](https://www.npmjs.com/package/@buyuldawevv/logger)
 [![License](https://img.shields.io/npm/l/@buyuldawevv/logger?style=flat-square)](https://www.npmjs.com/package/@buyuldawevv/logger)
@@ -70,7 +69,6 @@ logger({
 
 ### 02. `@buyuldawevv/masker`
 
-[![GitHub repo](https://img.shields.io/badge/GitHub-Repository-181717?style=flat-square&logo=github)](https://github.com/buyuldawev/masker.pkg)
 [![npm version](https://img.shields.io/npm/v/@buyuldawevv/masker?style=flat-square)](https://www.npmjs.com/package/@buyuldawevv/masker)
 [![npm downloads](https://img.shields.io/npm/dm/@buyuldawevv/masker?style=flat-square)](https://www.npmjs.com/package/@buyuldawevv/masker)
 [![License](https://img.shields.io/npm/l/@buyuldawevv/masker?style=flat-square)](https://www.npmjs.com/package/@buyuldawevv/masker)
