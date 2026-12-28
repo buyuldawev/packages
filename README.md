@@ -4,7 +4,7 @@
 
 ### Building small tools. Solving everyday problems.
 
-A collection of lightweight JavaScript and TypeScript utilities developed and maintained by **[@buyuldawevv](https://github.com/buyuldawevv)**.
+A collection of lightweight JavaScript and TypeScript utilities developed and maintained by **[@buyuldawevv](https://github.com/buyuldawev)**.
 
 [![GitHub](https://img.shields.io/badge/GitHub-buyuldawev-4a95f7?logo=github&logoColor=white)](https://github.com/buyuldawev)
 [![npm](https://img.shields.io/badge/npm-%40buyuldawevv-green?logo=npm&logoColor=white)](https://www.npmjs.com/~buyuldawevv)
@@ -119,6 +119,77 @@ mask("+998901234567", {
 
 ---
 
+### 03. @buyuldawevv/gen
+
+A lightweight and secure universal generator for JavaScript and TypeScript applications.
+
+Provides a collection of generators for creating random IDs, UUIDs, numeric identifiers, formatted card identifiers, custom identifiers, and predefined entity IDs.
+
+[![npm version](https://img.shields.io/npm/v/@buyuldawevv/gen?color=green&logo=npm&logoColor=white)](https://www.npmjs.com/package/@buyuldawevv/gen)
+[![npm downloads](https://img.shields.io/npm/dm/@buyuldawevv/gen?color=green&logo=npm&logoColor=white)](https://www.npmjs.com/package/@buyuldawevv/gen)
+[![License](https://img.shields.io/npm/l/@buyuldawevv/masker?color=green)](https://github.com/buyuldawev/masker.pkg/blob/main/LICENSE)
+[![GitHub](https://img.shields.io/badge/GitHub-Repository-4a95f7?logo=github&logoColor=white)](https://github.com/buyuldawev/gen.pkg)
+
+**Features**
+
+- Random alphanumeric ID generation.
+- UUID v4 generation.
+- Numeric identifier generation.
+- Formatted card identifier generation.
+- Custom alphabets, prefixes, and suffixes.
+- Predefined entity generators for users, wallets, orders, and transactions.
+- Cryptographically secure randomness using Node.js `crypto` APIs.
+- TypeScript type definitions.
+- Simple function-based API.
+
+**Installation**
+
+```bash
+npm install @buyuldawevv/gen
+```
+
+**Quick Example**
+
+```typescript
+import { gen } from "@buyuldawevv/gen";
+
+// Generate a random ID
+const id = gen.id();
+
+// Generate a UUID
+const uuid = gen.uuid();
+
+// Generate a numeric identifier
+const numeric = gen.numeric(8);
+
+// Generate a card identifier
+const card = gen.card();
+
+// Generate entity IDs
+const userId = gen.entity.user();
+const walletId = gen.entity.wallet();
+const orderId = gen.entity.order();
+const transactionId = gen.entity.transaction();
+
+console.log({
+  id,
+  uuid,
+  numeric,
+  card,
+  userId,
+  walletId,
+  orderId,
+  transactionId
+});
+```
+
+**Links**
+
+- [npm Package](https://www.npmjs.com/package/@buyuldawevv/gen)
+- [GitHub Repository](https://github.com/buyuldawev/gen.pkg)
+
+---
+
 ## Technology Stack
 
 | Technology | Purpose |
@@ -126,6 +197,7 @@ mask("+998901234567", {
 | TypeScript | Package development |
 | JavaScript | Runtime compatibility |
 | Node.js | Runtime environment |
+| Node.js Crypto | Secure random generation |
 | npm | Package distribution |
 
 ## Development Philosophy
