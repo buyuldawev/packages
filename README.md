@@ -190,6 +190,71 @@ console.log({
 
 ---
 
+---
+
+### 04. @buyuldawevv/nats-client
+
+A lightweight and type-safe NATS client wrapper for JavaScript and TypeScript applications.
+
+Simplifies event-driven communication between microservices with a developer-friendly API for publishing messages, subscribing to subjects, and monitoring NATS connection events.
+
+[![npm version](https://img.shields.io/npm/v/@buyuldawevv/nats-client?color=green&logo=npm&logoColor=white)](https://www.npmjs.com/package/@buyuldawevv/nats-client)
+[![npm downloads](https://img.shields.io/npm/dm/@buyuldawevv/nats-client?color=green&logo=npm&logoColor=white)](https://www.npmjs.com/package/@buyuldawevv/nats-client)
+[![License](https://img.shields.io/npm/l/@buyuldawevv/nats-client?color=green)](https://github.com/buyuldawev/nats-client.pkg/blob/main/LICENSE)
+[![GitHub](https://img.shields.io/badge/GitHub-Repository-4a95f7?logo=github&logoColor=white)](https://github.com/buyuldawev/nats-client.pkg)
+
+**Features**
+
+- Simple message publishing with `publish()`.
+- Asynchronous message subscriptions with `subscribe()`.
+- Generic TypeScript support for message payloads.
+- Automatic JSON serialization and deserialization.
+- Automatic NATS connection and reconnection.
+- Connection lifecycle monitoring.
+- Support for synchronous and asynchronous message handlers.
+- Built-in subscription error handling and logging.
+- Access to the underlying NATS connection.
+- Official NATS StringCodec support.
+- TypeScript type definitions.
+
+**Installation**
+
+```bash
+npm install @buyuldawevv/nats-client
+```
+
+**Quick Example**
+
+```typescript
+import {
+  publish,
+  subscribe,
+  getBrokerStatus
+} from "@buyuldawevv/nats-client";
+
+// Monitor NATS connection events
+getBrokerStatus();
+
+// Publish an event
+publish("user.registered", {
+  userId: "user_123",
+  email: "user@example.com"
+});
+
+// Subscribe to an event
+subscribe<{
+  userId: string;
+  email: string;
+}>("user.registered", async (data) => {
+  console.log("New user:", data);
+});
+```
+
+**Links**
+
+- [npm Package](https://www.npmjs.com/package/@buyuldawevv/nats-client)
+- [GitHub Repository](https://github.com/buyuldawev/nats-client.pkg)
+
 ## Technology Stack
 
 | Technology | Purpose |
